@@ -1,5 +1,3 @@
-# **Project 2 : MLFQ and stride scheduling**
-
 *This markdown is for ELE3021 Hanyang University Operating Systems class.  
 Our goal is to design new scheduler using MLFQ and stride scheduling.*
 
