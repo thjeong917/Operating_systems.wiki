@@ -188,3 +188,9 @@ itrunc(struct inode *ip)
 * Truncate inode (discard contents).
 * Only called when the inode has no links to it (no directory entries referring to it) and has no in-memory reference to it (not an open file or current directory).
 * In double indirect block, it needs to go through 2 for loops for using `bfree()` to free a disk block.
+
+
+## **Result**
+-----------------------------------------------------------------------
+![os_3_1](https://user-images.githubusercontent.com/33930852/64948973-23084180-d8b3-11e9-9e10-00dbc0ef4bcc.png)
+![os_3_2](https://user-images.githubusercontent.com/33930852/64948975-23084180-d8b3-11e9-99e2-fcb432a682d5.png)
