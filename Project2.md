@@ -56,3 +56,7 @@ respectively
 * In stride scheduling, each process has 'stride' and 'pass'.
 * Stride is result of (1000/cpu_share). Pass will be the sum of stride in each process.
 * All I had to do was just compare each process's pass and add one more stride to process who has lower pass.
+
+## **Result**
+---------------------------------------------------------------------
+![result](./images/os_1.JPG)
