@@ -59,4 +59,5 @@ respectively
 
 ## **Result**
 ---------------------------------------------------------------------
-![result](./images/os_1.JPG)
+
+![result1](./images/os_1.JPG)
