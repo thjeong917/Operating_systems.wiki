@@ -17,7 +17,7 @@ Our goal is to expand the maximum size a file can have by implementing double in
 
 ### *File : file.h*
 
-```{.cpp}
+```cpp
 struct inode {
   uint dev;           // Device number
   uint inum;          // Inode number
@@ -37,7 +37,7 @@ struct inode {
 
 ### *File : param.h*
 
-```{.cpp}
+```cpp
 #define FSSIZE       2000  // size of file system in blocks
 ```
 * It is specified in Project 4 specification to define `FSSIZE` as 2000.
@@ -45,7 +45,7 @@ struct inode {
 
 ### *File : fs.h*
 
-```{.cpp}
+```cpp
 #define NDIRECT 11
 #define NINDIRECT (BSIZE / sizeof(uint)) // 128
 #define NDINDIRECT (NINDIRECT * NINDIRECT) // 128*128
@@ -70,7 +70,7 @@ struct dinode {
 ### *FILE : fs.c*
 #### static uint bmap(struct inode *ip, uint bn);
 
-```{.cpp}
+```cpp
 static uint
 bmap(struct inode *ip, uint bn)
 {
@@ -133,7 +133,7 @@ bmap(struct inode *ip, uint bn)
 
 #### static void itrunc(struct inode *ip);
 
-```{.cpp}
+```cpp
 static void
 itrunc(struct inode *ip)
 {
