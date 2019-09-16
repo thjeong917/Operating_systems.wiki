@@ -60,4 +60,4 @@ respectively
 ## **Result**
 ---------------------------------------------------------------------
 
-![result1](./images/os_1.JPG)
+![os_1](https://user-images.githubusercontent.com/33930852/64948965-213e7e00-d8b3-11e9-9372-68ce5ca9ffcb.JPG)
