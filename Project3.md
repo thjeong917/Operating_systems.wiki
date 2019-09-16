@@ -127,7 +127,7 @@ int thread_create (thread_t* thread, void* (*start_routine)(void *), void* arg)
 * After all, change state to 'RUNNABLE' with locking.
 
 ### void thread_exit(void *retval);
-```{.cpp}
+```cpp
 void 
 thread_exit(void* retval)
 {
@@ -174,7 +174,7 @@ thread_exit(void* retval)
 * In addition to 'exit()', this system call needs to store 'retval', with is return value of the thread.
 
 ### int thread_join(thread_t thread, void **retval);
-```{.cpp}
+```cpp
 int
 thread_join(thread_t thread, void** retval)
 {
@@ -223,7 +223,7 @@ thread_join(thread_t thread, void** retval)
 ## **Interaction with system calls**
 -----------------------------------------------------------------------
 ### exit(), wait()
-```{.cpp}
+```cpp
 void
 exit(void)
 {
@@ -324,7 +324,7 @@ exit(void)
     panic("zombie exit");
 }
 ```
-```{.cpp}
+```cpp
 int
 wait(void)
 {
@@ -393,7 +393,7 @@ wait(void)
 * In `wait()`, search through ptable for orphan threads and deallocate all those orphan threads. 
 
 ### fork()
-```{.cpp}
+```cpp
 int
 fork(void)
 {
@@ -446,7 +446,7 @@ fork(void)
 * So I made a new function `copyuvm2()` which ignores condition checking 'page not present' if proc is thread.
 
 ### exec()
-```{.cpp}
+```cpp
 int
 exec(char *path, char **argv)
 {
@@ -547,7 +547,7 @@ exec(char *path, char **argv)
 * So I made `freevm(oldpgdir)` to be executed only if proc is not thread.
 
 ### sbrk()
-```{.cpp}
+```cpp
 int
 growproc(int n)
 {
@@ -582,7 +582,7 @@ growproc(int n)
 * In `growproc()`, if proc is thread, change 'sz' of 'proc->parent', not 'proc'.
 
 ### kill()
-```{.cpp}
+```cpp
     int
 kill(int pid)
 {
@@ -611,7 +611,7 @@ kill(int pid)
 * In 'pipe.c', there is function `pipealloc()'.
 
 ### sleep()
-```{.cpp}
+```cpp
 void
 sleep(void *chan, struct spinlock *lk)
 {
@@ -645,7 +645,7 @@ sleep(void *chan, struct spinlock *lk)
 * When a specific thread executes a sleep system call, only the requested thread should be in the sleeping state for the requested time. If a thread is terminated, sleeping thread also has to be terminated.
 
 ### stride scheduling
-```{.cpp}
+```cpp
 int
 set_cpu_share(int cpu_share)
 {
