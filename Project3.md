@@ -682,6 +682,9 @@ set_cpu_share(int cpu_share)
 * In stridetest1, when a process is already being scheduled by Stride scheduler, subsequent threads spawned in the process will share the time slice for the process.
 * In stridetest2, threads are created first, and then calls `set_cpu_share()`. So I made `set_cpu_share()` to check every threads who has same pid with caller to share the time slice.
 
-## **Problems**
+## **Result**
 -----------------------------------------------------------------------
-*stridetest2 is done and works properly, but stridetest1 is not done yet.*
+![os_2_1](https://user-images.githubusercontent.com/33930852/64948967-21d71480-d8b3-11e9-8104-823eef89e361.JPG)
+![os_2_2](https://user-images.githubusercontent.com/33930852/64948968-21d71480-d8b3-11e9-90fb-eb65ce8ac9bb.JPG)
+![os_2_3](https://user-images.githubusercontent.com/33930852/64948971-226fab00-d8b3-11e9-9bce-436351ff2fe6.JPG)
+![os_2_4](https://user-images.githubusercontent.com/33930852/64948972-226fab00-d8b3-11e9-8e68-7ba6b5d8a2ae.JPG)
