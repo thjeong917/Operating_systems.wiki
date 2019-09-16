@@ -21,7 +21,7 @@ Our goal is to design make a light-weight process which is simplified version of
 ---------------------------------------------------------------------
 ### int thread_create(thread_t * thread, void * (*start_routine)(void *), void *arg);
 
-```{.cpp}
+```cpp
 int thread_create (thread_t* thread, void* (*start_routine)(void *), void* arg)
 {
     int i;
